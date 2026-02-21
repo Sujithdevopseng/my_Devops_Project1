@@ -4,7 +4,7 @@ pipeline {
     stages {
         stage('Clone Code') {
             steps {
-                git credentialsId: 'github-creds', url: 'https://github.com/your-repo.git', branch: 'main'
+                git credentialsId: 'github-creds', url: 'https://github.com/Sujithdevopseng/my_Devops_Project1.git', branch: 'main'
             }
         }
 
